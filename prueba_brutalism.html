@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Completo Soft-Pop Rounded - Reveal.js</title>
+    <link rel="stylesheet" href="src/style_brutalism.css">
+    <style>
+        /* Ajustes para previsualización fuera de Reveal.js */
+        body {
+            background-color: var(--bg-main);
+            padding: 50px;
+            color: var(--text-dark);
+            font-family: var(--font-main);
+        }
+        .section-preview {
+            border-bottom: 2px solid rgba(0,0,0,0.05);
+            margin-bottom: 80px;
+            padding-bottom: 40px;
+        }
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .color-card {
+            background: var(--bg-surface);
+            border: 3px solid var(--text-dark);
+            padding: 15px;
+            box-shadow: 6px 6px 0px var(--text-dark);
+            border-radius: var(--radius-md);
+        }
+        .color-swatch {
+            height: 60px;
+            margin-bottom: 10px;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: var(--radius-sm);
+        }
+        h2 { margin-top: 0; color: var(--accent-blue); text-transform: uppercase; font-weight: 900; font-family: var(--font-titles); }
+        .font-info { font-family: var(--font-mono); font-size: 0.7em; color: #666; margin-bottom: 20px; }
+        
+        /* Simular estructura de Reveal para previsualizar listas */
+        .reveal { position: relative !important; width: 100% !important; height: auto !important; margin: 20px 0 !important; }
+    </style>
+</head>
+<body>
+
+    <h1 class="text-gradient">Catálogo: Soft-Pop Rounded + Fonts</h1>
+    <p>Combinación de <strong>Unigeo (Títulos)</strong> y <strong>Urbanist (Cuerpo)</strong> sobre la paleta Soft-Pop.</p>
+    <div class="font-info">H1-H3: Unigeo Bold | P, LI, Badges: Urbanist</div>
+
+    <div class="section-preview">
+        <h2>1. Paleta de Colores</h2>
+        <div class="color-grid">
+            <div class="color-card" style="box-shadow: 6px 6px 0px var(--accent-blue);">
+                <div class="color-swatch" style="background: #91A9EF;"></div>
+                <strong>Blue Soft</strong><br><code>#91A9EF</code>
+            </div>
+            <div class="color-card" style="box-shadow: 6px 6px 0px var(--accent-yellow);">
+                <div class="color-swatch" style="background: #F7CB45;"></div>
+                <strong>Yellow Warm</strong><br><code>#F7CB45</code>
+            </div>
+            <div class="color-card" style="box-shadow: 6px 6px 0px var(--accent-pink);">
+                <div class="color-swatch" style="background: #FF91E8;"></div>
+                <strong>Pink Pop</strong><br><code>#FF91E8</code>
+            </div>
+            <div class="color-card" style="box-shadow: 6px 6px 0px var(--accent-teal);">
+                <div class="color-swatch" style="background: #20A293;"></div>
+                <strong>Teal Dark</strong><br><code>#20A293</code>
+            </div>
+            <div class="color-card" style="box-shadow: 6px 6px 0px var(--accent-purple);">
+                <div class="color-swatch" style="background: #B196FF;"></div>
+                <strong>Lavender</strong><br><code>#B196FF</code>
+            </div>
+            <div class="color-card">
+                <div class="color-swatch" style="background: #F9F5F2;"></div>
+                <strong>BG Main</strong><br><code>#F9F5F2</code>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-preview">
+        <h2>2. Tipografía y Énfasis</h2>
+        <p>Este texto utiliza <strong>Urbanist</strong>, una fuente geométrica muy legible.</p>
+        <p class="text-neon">Efecto Neón con Bordes Suaves</p>
+        <div style="margin: 20px 0;"><span class="text-gradient">Título en Caja Blanca</span></div>
+        <p class="text-muted">Detalles técnicos en Fira Code: <code>console.log("Sistema Neobrutalista");</code></p>
+    </div>
+
+    <div class="section-preview">
+        <h2>3. Componentes Redondeados</h2>
+        <div class="flex-row-center">
+            <div class="box-surface">
+                <div class="card-icon">⚡</div>
+                <strong>Box Surface</strong>
+                <p>Usa la fuente Urbanist para el contenido interno.</p>
+            </div>
+            <div class="box-highlight">
+                <div style="font-size: 1.2em;">💡</div>
+                <strong>Box Highlight</strong>
+                <p>Rosa con bordes Dark Ink y esquinas de 16px.</p>
+            </div>
+        </div>
+
+        <div class="grid-4-inline" style="margin-top: 30px;">
+            <div class="box-surface"><strong>Grid 1</strong></div>
+            <div class="box-surface" style="box-shadow: 6px 6px 0px var(--accent-blue);"><strong>Grid 2</strong></div>
+            <div class="box-surface"><strong>Grid 3</strong></div>
+            <div class="box-surface"><strong>Grid 4</strong></div>
+        </div>
+    </div>
+
+    <div class="section-preview">
+        <h2>4. Bloques de Resaltado</h2>
+        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+            <div class="box-highlight-blue">Variante Azul Técnica</div>
+            <div class="box-highlight-yellow">Variante Amarilla Advertencia</div>
+            <div class="box-highlight-teal">Variante Teal Éxito</div>
+        </div>
+    </div>
+
+    <div class="section-preview">
+        <h2>5. Mensajes y Etiquetas (Pill Style)</h2>
+        <div class="callout">Callout con Urbanist y sombra Amarilla.</div>
+        <div class="callout callout-warning">Callout Warning con sombra Rosa.</div>
+        <div style="margin-top: 20px;">
+            <span class="badge badge-mint">Urbanist Badge</span>
+            <span class="badge badge-orange">Urbanist Badge</span>
+            <span class="badge badge-outline">Outline Pill</span>
+        </div>
+    </div>
+
+    <div class="section-preview">
+        <h2>6. Listas Neobrutalistas (Sistema V2)</h2>
+        <div class="reveal">
+            <ul>
+                <li>Contenedor con Fondo Blanco Puro</li>
+                <li>Texto Justificado al Centro</li>
+                <li>Sombra Neobrutalista Sólida</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section-preview">
+        <h2>7. Imágenes (Política de Contención)</h2>
+        <div class="flex-row-center">
+            <div style="text-align:center">
+                <div style="width:120px; height:120px; background:#ccc; border:3px solid #000; border-radius:50%; margin-bottom:10px; display:flex; align-items:center; justify-content:center">IMG</div>
+                <span class="text-muted">img-box (Circular)</span>
+            </div>
+            <div style="text-align:center">
+                <div style="width:180px; height:100px; background:#ccc; border:3px solid #000; border-radius:var(--radius-md); margin-bottom:10px; display:flex; align-items:center; justify-content:center">IMG</div>
+                <span class="text-muted">img-centered (Contain)</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

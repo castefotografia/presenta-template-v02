@@ -1,0 +1,287 @@
+/* ==========================================================================
+   0. FUENTES (Locales)
+   ========================================================================== */
+@font-face {
+    font-family: 'Unigeo';
+    src: url('../fonts brutalism/unigeo/Unigeo 2023-08-02 (MF)/TTF/Unigeo64-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Unigeo';
+    src: url('../fonts brutalism/unigeo/Unigeo 2023-08-02 (MF)/TTF/Unigeo64-Extrabold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Urbanist';
+    src: url('../fonts brutalism/urbanist/static/Urbanist-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Urbanist';
+    src: url('../fonts brutalism/urbanist/static/Urbanist-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* ==========================================================================
+   1. EL ALMACÉN (Variables de diseño - BRUTALISMO SOFT-POP)
+   ========================================================================== */
+:root {
+    /* Paleta Principal solicitada */
+    --bg-main: #F9F5F2;
+    --bg-surface: #FFFFFF;
+    --text-dark: #282825;
+    
+    /* Colores de Acento */
+    --accent-blue: #91A9EF;
+    --accent-yellow: #F7CB45;
+    --accent-pink: #FF91E8;
+    --accent-teal: #20A293;
+    --accent-purple: #B196FF;
+
+    /* Mapeo para compatibilidad con index.html */
+    --accent-mint: var(--accent-teal);
+    --accent-cream: var(--bg-main);
+    --accent-orange: var(--accent-pink);
+
+    /* Estética Brutalista (Bordes en color oscuro #282825) */
+    --brutal-border: 3px solid var(--text-dark);
+    --brutal-shadow: 6px 6px 0px var(--text-dark);
+    --brutal-shadow-blue: 6px 6px 0px var(--accent-blue);
+    --brutal-shadow-yellow: 6px 6px 0px var(--accent-yellow);
+    
+    /* Redondeado Soft-Pop */
+    --radius-lg: 16px;
+    --radius-md: 10px;
+    --radius-sm: 4px;
+    --radius-pill: 50px;
+    
+    /* Tipografía combinada: Unigeo para títulos, Urbanist para cuerpo */
+    --font-titles: 'Unigeo', sans-serif;
+    --font-main: 'Urbanist', sans-serif;
+    --font-mono: 'Fira Code', monospace;
+}
+
+/* ==========================================================================
+   2. VALORES POR DEFECTO (.reveal)
+   ========================================================================== */
+.reveal {
+    background-color: var(--bg-main);
+    font-family: var(--font-main);
+    color: var(--text-dark);
+}
+
+.reveal *, .reveal *::before, .reveal *::after {
+    box-sizing: border-box;
+}
+
+.reveal .backgrounds {
+    background-color: var(--bg-main);
+}
+
+/* Forzar que el contenido no desborde el canvas de Reveal.js */
+.reveal .slides section {
+    height: 100%;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 20px !important;
+    overflow: hidden !important; /* REGLA DE ORO: Nada sale del canvas */
+}
+
+.reveal h1, .reveal h2, .reveal h3 {
+    font-family: var(--font-titles);
+    color: var(--text-dark);
+    text-transform: uppercase;
+    line-height: 1.0;
+    margin-bottom: 0.3em !important;
+    width: 100%;
+    text-align: center;
+}
+
+.reveal h1 { font-weight: 800; font-size: 2.0em !important; }
+.reveal h2 { font-weight: 700; font-size: 1.5em !important; }
+.reveal h3 { font-weight: 700; font-size: 1.1em !important; }
+
+.reveal p, .reveal li {
+    font-family: var(--font-main);
+    color: var(--text-dark);
+    line-height: 1.3;
+    font-weight: 400;
+    font-size: 0.8em !important;
+}
+
+/* Listas con estilo Neobrutalista */
+.reveal ul, .reveal ol {
+    display: inline-block;
+    text-align: center !important; /* Centrado solicitado */
+    list-style-position: inside;
+    border: var(--brutal-border);
+    border-radius: var(--radius-md);
+    padding: 15px 30px;
+    background: #FFFFFF !important; /* Contenido blanco solicitado */
+    box-shadow: var(--brutal-shadow);
+    margin: 15px auto !important;
+    max-width: 90%;
+}
+
+.reveal li {
+    list-style-type: none;
+    margin-bottom: 0.4em;
+    position: relative;
+    text-align: center !important;
+}
+
+.reveal li::before {
+    content: "→";
+    color: var(--accent-blue);
+    margin-right: 10px;
+    font-family: var(--font-mono);
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   3. COMPONENTES
+   ========================================================================== */
+.img-full { width: 100%; max-height: 250px !important; object-fit: cover; border: var(--brutal-border); border-radius: var(--radius-lg); }
+.img-half { width: 40%; max-height: 200px !important; border: var(--brutal-border); float: none !important; margin: 10px auto !important; box-shadow: var(--brutal-shadow); border-radius: var(--radius-md); object-fit: cover; }
+.img-centered { max-width: 40%; max-height: 220px !important; height: auto; display: block !important; margin: 10px auto !important; border: var(--brutal-border); box-shadow: var(--brutal-shadow); border-radius: var(--radius-lg); object-fit: contain; }
+.img-box { 
+    width: 120px; 
+    height: 120px; 
+    object-fit: cover; 
+    border: var(--brutal-border);
+    display: block;
+    margin: 5px auto;
+    box-shadow: 4px 4px 0px var(--accent-yellow);
+    border-radius: 50%;
+}
+
+.flex-row-center {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 5px 0;
+    width: 100%;
+}
+
+.box-surface {
+    background-color: var(--bg-surface);
+    padding: 0.8rem !important;
+    border: var(--brutal-border);
+    box-shadow: var(--brutal-shadow);
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-lg);
+    width: fit-content;
+    max-width: 95%;
+}
+
+.grid-4-inline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    width: 100%;
+    margin: 5px auto;
+}
+
+.grid-4-inline .box-surface {
+    padding: 0.5rem !important;
+    margin: 0;
+    width: 100%;
+}
+
+/* Etiquetas (Badges) */
+.badge {
+    display: inline-block;
+    padding: 0.2em 0.8em;
+    font-size: 0.4em !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: 2px solid var(--text-dark);
+    box-shadow: 2px 2px 0px var(--text-dark);
+    border-radius: var(--radius-pill);
+    margin: 2px;
+}
+.badge-mint { background: var(--accent-teal); color: #FFF; }
+.badge-orange { background: var(--accent-pink); color: var(--text-dark); }
+.badge-outline { border: 2px solid var(--text-dark); color: var(--text-dark); background: transparent; }
+
+/* Callouts */
+.callout {
+    padding: 0.6rem 1rem !important;
+    margin: 5px 0;
+    border: var(--brutal-border);
+    background: var(--bg-surface);
+    box-shadow: 4px 4px 0px var(--accent-yellow);
+    border-radius: var(--radius-md);
+    font-size: 0.75em !important;
+}
+
+/* Highlights */
+.box-highlight {
+    border: var(--brutal-border);
+    background: var(--accent-pink);
+    padding: 0.8rem !important;
+    box-shadow: 4px 4px 0px var(--text-dark);
+    color: var(--text-dark);
+    border-radius: var(--radius-md);
+    margin: 5px 0;
+}
+
+.box-highlight-blue, .box-highlight-yellow, .box-highlight-teal {
+    border: var(--brutal-border);
+    padding: 0.8rem !important;
+    box-shadow: 4px 4px 0px var(--text-dark);
+    color: var(--text-dark);
+    border-radius: var(--radius-md);
+    margin: 5px 0;
+}
+.box-highlight-blue { background: var(--accent-blue); }
+.box-highlight-yellow { background: var(--accent-yellow); }
+.box-highlight-teal { background: var(--accent-teal); color: #FFF; }
+
+/* Utilidades */
+.text-neon {
+    color: var(--text-dark) !important;
+    background: var(--accent-yellow);
+    padding: 1px 5px;
+    box-shadow: 2px 2px 0px var(--accent-blue);
+    border-radius: var(--radius-sm);
+}
+
+.text-gradient {
+    background: #FFFFFF !important;
+    color: var(--text-dark) !important;
+    padding: 8px 16px !important;
+    display: block !important;
+    width: fit-content !important;
+    margin: 0 auto 15px auto !important;
+    border: var(--brutal-border) !important;
+    box-shadow: 4px 4px 0px var(--accent-blue) !important;
+    border-radius: var(--radius-sm);
+    text-align: center;
+}
+
+/* Gradientes Preestablecidos (Desactivados para Brutalismo) */
+.bg-gradient-dark, .bg-gradient-purple, .bg-gradient-mint-purple {
+    background: var(--bg-main) !important;
+}
+
+/* Emojis 3D */
+.emoji-3d { height: 1.0em !important; margin: 0 2px !important; }
+.emoji-3d-lg { height: 1.5em !important; margin: 4px !important; }
+
+body { margin: 0; }

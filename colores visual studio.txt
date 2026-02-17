@@ -1,0 +1,7 @@
+#6A9955 (verde)
+#CE9178 (naranja)
+#569CD6 (azul)
+#DCDCAA (amarillo)
+#4EC9B0 (verde azulado)
+#9CDCFE (azul claro)
+#B5CEA8 (verde claro)
